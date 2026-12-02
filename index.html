@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-house="gryffindor" data-mode="nox">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Wizarding Portfolio</title>
+  <meta name="description" content="My personal portfolio, wizarding style." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=IM+Fell+English&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/styles/style.css" />
+</head>
+<body>
+  <div class="candles" id="candles" aria-hidden="true"></div>
+  <canvas id="sparkles" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a href="#hall" class="nav__brand"><img id="crest-nav" alt="Crest" /><span id="nav-name"></span></a>
+    <nav class="nav__links">
+      <a href="#sorting">Sorting Hat</a>
+      <a href="#spells">Spells</a>
+      <a href="#requirement">Projects</a>
+      <a href="#map">Map</a>
+      <a href="#owl">Owl Post</a>
+    </nav>
+    <div class="nav__tools">
+      <select id="house-select" aria-label="Choose house">
+        <option value="gryffindor">Red + Gold</option>
+        <option value="slytherin">Green + Silver</option>
+        <option value="ravenclaw">Blue + Bronze</option>
+        <option value="hufflepuff">Yellow + Black</option>
+      </select>
+      <button id="mode-toggle" class="btn btn--small" aria-label="Toggle light">Lumos</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hall" class="hero">
+      <div class="hero__text reveal">
+        <p class="eyebrow">Welcome to</p>
+        <h1 id="hero-name"></h1>
+        <h2 id="hero-title"></h2>
+        <p id="hero-tagline" class="tagline"></p>
+        <a href="#requirement" class="btn">Enter the Castle</a>
+      </div>
+      <div class="hero__portrait reveal">
+        <div class="frame"><img id="profile-img" alt="Portrait" /></div>
+      </div>
+    </section>
+
+    <section id="sorting" class="section reveal">
+      <h2 class="section__title">The Sorting Hat</h2>
+      <div class="parchment">
+        <p id="about-text"></p>
+        <button id="sort-btn" class="btn btn--small">Sort me!</button>
+        <p id="sort-result" class="sort-result" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="spells" class="section reveal">
+      <h2 class="section__title">Potions &amp; Spells</h2>
+      <div id="skills-grid" class="grid grid--skills"></div>
+    </section>
+
+    <section id="requirement" class="section reveal">
+      <h2 class="section__title">The Room of Requirement</h2>
+      <input id="project-search" class="search" type="search" placeholder="Accio project..." aria-label="Search projects" />
+      <div id="projects-grid" class="grid grid--projects"></div>
+    </section>
+
+    <section id="map" class="section reveal">
+      <h2 class="section__title">The Marauder's Map</h2>
+      <ol id="timeline-list" class="timeline"></ol>
+    </section>
+
+    <section id="owl" class="section reveal">
+      <h2 class="section__title">Owl Post</h2>
+      <div class="parchment parchment--center">
+        <p>Send me an owl.</p>
+        <div id="contact-links" class="contact"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img id="crest-footer" alt="Crest" />
+    <p id="footer-text"></p>
+  </footer>
+
+  <script type="module" src="dist/ts/main.js"></script>
+</body>
+</html>
