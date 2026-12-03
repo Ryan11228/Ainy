@@ -4,105 +4,124 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>My Wizarding Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=IM+Fell+English&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=IM+Fell+English&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div id="progress"></div>
+  <div id="stars"></div>
   <div id="candles"></div>
   <canvas id="sparkles"></canvas>
 
   <!-- NAVBAR -->
   <header class="nav">
-    <strong>YOUR NAME</strong>
-    <nav>
+    <a href="#top" class="brand"><span class="brand-icon">⚡</span> <span id="nav-name">YOUR NAME</span></a>
+    <nav id="menu-links">
       <a href="#about">About</a>
       <a href="#quiz">Quiz</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
       <a href="#contact">Contact</a>
     </nav>
-    <div>
-      <select id="house">
-        <option value="gryffindor">Red + Gold</option>
-        <option value="slytherin">Green + Silver</option>
-        <option value="ravenclaw">Blue + Bronze</option>
-        <option value="hufflepuff">Yellow + Black</option>
+    <div class="tools">
+      <select id="house" aria-label="House colors">
+        <option value="gryffindor">🦁 Red + Gold</option>
+        <option value="slytherin">🐍 Green + Silver</option>
+        <option value="ravenclaw">🦅 Blue + Bronze</option>
+        <option value="hufflepuff">🦡 Yellow + Black</option>
       </select>
       <button id="mode" class="btn small">Lumos</button>
+      <button id="burger" class="btn small" aria-label="Menu">☰</button>
     </div>
   </header>
 
-  <!-- HERO: paste your photo link in src -->
-  <section class="hero">
-    <div>
-      <p class="eyebrow">Welcome to</p>
-      <h1>YOUR NAME</h1>
-      <h2>Frontend Developer</h2>
-      <p>Turning ideas into magic, one line of code at a time.</p>
-      <a href="#projects" class="btn">Enter the Castle</a>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-text">
+      <p class="eyebrow">✦ Welcome to the portfolio of ✦</p>
+      <h1 id="hero-name">YOUR NAME</h1>
+      <h2 id="hero-role">Frontend Developer</h2>
+      <p class="typed-line">I am <span id="typed"></span><span class="cursor">|</span></p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">Enter the Castle</a>
+        <a href="#contact" class="btn ghost">Send an Owl 🦉</a>
+      </div>
     </div>
-    <div class="frame">
-      <img src="PASTE-YOUR-PHOTO-LINK-HERE" alt="My photo" />
+    <div class="hero-photo">
+      <div class="rune-ring"></div>
+      <div class="rune-ring ring2"></div>
+      <div class="frame"><img id="photo" alt="Portrait" /></div>
     </div>
+    <svg class="castle" viewBox="0 -30 1200 250" preserveAspectRatio="none" fill="currentColor"><rect x="0" y="170" width="1200" height="50"/><rect x="20" y="130" width="60" height="90"/><polygon points="14,130 50.0,80 86,130"/><rect x="110" y="80" width="50" height="140"/><polygon points="104,80 135.0,20 166,80"/><rect x="190" y="120" width="70" height="100"/><rect x="190" y="112" width="8" height="8"/><rect x="204" y="112" width="8" height="8"/><rect x="218" y="112" width="8" height="8"/><rect x="232" y="112" width="8" height="8"/><rect x="246" y="112" width="8" height="8"/><rect x="280" y="50" width="60" height="170"/><polygon points="274,50 310.0,-20 346,50"/><rect x="370" y="110" width="90" height="110"/><rect x="370" y="102" width="8" height="8"/><rect x="384" y="102" width="8" height="8"/><rect x="398" y="102" width="8" height="8"/><rect x="412" y="102" width="8" height="8"/><rect x="426" y="102" width="8" height="8"/><rect x="440" y="102" width="8" height="8"/><rect x="454" y="102" width="8" height="8"/><rect x="480" y="70" width="50" height="150"/><polygon points="474,70 505.0,10 536,70"/><rect x="560" y="100" width="70" height="120"/><rect x="560" y="92" width="8" height="8"/><rect x="574" y="92" width="8" height="8"/><rect x="588" y="92" width="8" height="8"/><rect x="602" y="92" width="8" height="8"/><rect x="616" y="92" width="8" height="8"/><rect x="650" y="45" width="60" height="175"/><polygon points="644,45 680.0,-25 716,45"/><rect x="740" y="115" width="80" height="105"/><rect x="740" y="107" width="8" height="8"/><rect x="754" y="107" width="8" height="8"/><rect x="768" y="107" width="8" height="8"/><rect x="782" y="107" width="8" height="8"/><rect x="796" y="107" width="8" height="8"/><rect x="810" y="107" width="8" height="8"/><rect x="840" y="75" width="50" height="145"/><polygon points="834,75 865.0,15 896,75"/><rect x="920" y="105" width="70" height="115"/><rect x="920" y="97" width="8" height="8"/><rect x="934" y="97" width="8" height="8"/><rect x="948" y="97" width="8" height="8"/><rect x="962" y="97" width="8" height="8"/><rect x="976" y="97" width="8" height="8"/><rect x="1010" y="60" width="60" height="160"/><polygon points="1004,60 1040.0,-5 1076,60"/><rect x="1100" y="125" width="70" height="95"/><rect x="1100" y="117" width="8" height="8"/><rect x="1114" y="117" width="8" height="8"/><rect x="1128" y="117" width="8" height="8"/><rect x="1142" y="117" width="8" height="8"/><rect x="1156" y="117" width="8" height="8"/></svg>
   </section>
 
+  <!-- MARQUEE -->
+  <div class="marquee"><div class="marquee-track" id="marquee"></div></div>
+
+  <!-- STATS -->
+  <section class="stats" id="stats"></section>
+
   <!-- ABOUT -->
-  <section id="about" class="section">
-    <h2 class="title">The Sorting Hat</h2>
-    <div class="parchment">
-      <p>Write about yourself here.</p>
+  <section id="about" class="section reveal">
+    <h2 class="title">The Great Hall</h2>
+    <div class="about-grid">
+      <div class="parchment" id="about-box"></div>
+      <div class="facts" id="facts"></div>
     </div>
   </section>
 
   <!-- QUIZ -->
-  <section id="quiz" class="section">
-    <h2 class="title">The Sorting Quiz</h2>
-    <div class="parchment center" id="quiz-box"></div>
+  <section id="quiz" class="section reveal">
+    <h2 class="title">The Sorting Hat</h2>
+    <div class="quiz-wrap">
+      <div class="hat">🎩</div>
+      <div class="parchment center" id="quiz-box"></div>
+    </div>
   </section>
 
-  <!-- SKILLS: copy a card to add more -->
-  <section id="skills" class="section">
+  <!-- SKILLS -->
+  <section id="skills" class="section reveal">
     <h2 class="title">Potions &amp; Spells</h2>
-    <div class="grid">
-      <div class="card"><h3>HTML</h3></div>
-      <div class="card"><h3>CSS</h3></div>
-      <div class="card"><h3>JavaScript</h3></div>
-      <div class="card"><h3>TypeScript</h3></div>
-    </div>
+    <div class="grid skills" id="skills-grid"></div>
   </section>
 
-  <!-- PROJECTS: copy a card to add more, paste image link in src -->
-  <section id="projects" class="section">
+  <!-- PROJECTS -->
+  <section id="projects" class="section reveal">
     <h2 class="title">The Room of Requirement</h2>
-    <div class="grid">
-      <div class="card">
-        <img src="PASTE-PROJECT-IMAGE-LINK-HERE" alt="Project 1" />
-        <h3>Project One</h3>
-        <p>Short description of the project.</p>
-        <a href="https://github.com/yourname/project1">Code</a>
-      </div>
-      <div class="card">
-        <img src="PASTE-PROJECT-IMAGE-LINK-HERE" alt="Project 2" />
-        <h3>Project Two</h3>
-        <p>Short description of the project.</p>
-        <a href="https://github.com/yourname/project2">Code</a>
-      </div>
-    </div>
+    <div class="filters" id="filters"></div>
+    <div class="grid projects" id="projects-grid"></div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" class="section reveal">
+    <h2 class="title">The Marauder's Map</h2>
+    <ol class="timeline" id="timeline"></ol>
+  </section>
+
+  <!-- TROPHIES -->
+  <section id="trophies" class="section reveal">
+    <h2 class="title">The Trophy Room</h2>
+    <div class="grid trophies" id="trophy-grid"></div>
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="section">
+  <section id="contact" class="section reveal">
     <h2 class="title">Owl Post</h2>
-    <div class="parchment center">
-      <p>Send me an owl.</p>
-      <a class="btn" href="mailto:you@example.com">Email me</a>
-      <a class="btn small" href="https://github.com/yourname">GitHub</a>
-      <a class="btn small" href="https://linkedin.com/in/yourname">LinkedIn</a>
+    <div class="parchment center owl-box">
+      <div class="owl">🦉</div>
+      <p>Have an idea, a question, or just want to say hello? Send me an owl!</p>
+      <div class="contact-buttons" id="contact-buttons"></div>
     </div>
   </section>
 
-  <footer class="footer">Mischief managed. 🪄</footer>
+  <footer class="footer">
+    <div class="footer-icon">⚡</div>
+    <p id="footer-text"></p>
+    <p class="small-note">Mischief managed. 🪄</p>
+  </footer>
 
+  <button id="to-top" aria-label="Back to top">↑</button>
   <script src="script.js"></script>
 </body>
 </html>
