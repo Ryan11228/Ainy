@@ -1,0 +1,105 @@
+/* ===== COLORS (change these to restyle everything) ===== */
+[data-house="gryffindor"] { --main: #7a1f2b; --gold: #c9a24d; }
+[data-house="slytherin"]  { --main: #1f5a3a; --gold: #b8c2c9; }
+[data-house="ravenclaw"]  { --main: #1f3a7a; --gold: #b0783c; }
+[data-house="hufflepuff"] { --main: #e0b82e; --gold: #333333; }
+[data-mode="nox"]   { --bg: #0b1426; --text: #f1e5c8; }
+[data-mode="lumos"] { --bg: #f6edd6; --text: #2b1d14; }
+
+/* ===== BASIC ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Georgia, "IM Fell English", serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  font-size: 1.1rem;
+}
+h1, h2, h3 { font-family: "Cinzel", serif; }
+a { color: var(--gold); text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+/* ===== EFFECTS ===== */
+#candles { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 0; }
+.candle {
+  position: absolute; bottom: -60px; width: 10px; height: 30px;
+  background: #fff3c8; border-radius: 3px;
+  box-shadow: 0 -10px 14px 4px rgba(255, 170, 40, 0.7);
+  animation: float 20s linear infinite;
+}
+@keyframes float { to { transform: translateY(-120vh); } }
+#sparkles { position: fixed; inset: 0; pointer-events: none; z-index: 50; }
+
+/* ===== NAVBAR ===== */
+.nav {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; flex-wrap: wrap; gap: 1rem;
+  align-items: center; justify-content: space-between;
+  padding: 0.8rem 1.5rem;
+  background: var(--bg);
+  border-bottom: 1px solid var(--gold);
+}
+.nav nav { display: flex; gap: 1rem; }
+.nav a { color: var(--text); }
+select { padding: 0.3rem; background: var(--bg); color: var(--text); border: 1px solid var(--gold); }
+
+/* ===== BUTTONS ===== */
+.btn {
+  display: inline-block; cursor: pointer;
+  padding: 0.7rem 1.5rem; border-radius: 999px;
+  border: 2px solid var(--gold); background: var(--main); color: #fff;
+  font-family: "Cinzel", serif; font-weight: 700;
+}
+.btn:hover { box-shadow: 0 0 15px var(--gold); }
+.btn.small { padding: 0.3rem 0.9rem; font-size: 0.85rem; }
+
+/* ===== HERO ===== */
+.hero {
+  position: relative; z-index: 1;
+  min-height: 85vh; padding: 3rem 6vw;
+  display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: center;
+}
+.eyebrow { color: var(--gold); letter-spacing: 0.3em; text-transform: uppercase; font-size: 0.85rem; }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 4rem); text-shadow: 0 0 20px var(--gold); }
+.hero h2 { color: var(--gold); margin: 0.5rem 0 1rem; }
+.frame {
+  width: min(300px, 80vw); aspect-ratio: 4 / 5; padding: 12px; margin: auto;
+  background: var(--gold); border-radius: 150px 150px 12px 12px;
+  box-shadow: 0 0 40px var(--gold);
+}
+.frame img { width: 100%; height: 100%; object-fit: cover; border-radius: 138px 138px 4px 4px; }
+
+/* ===== SECTIONS ===== */
+.section { position: relative; z-index: 1; max-width: 1000px; margin: 0 auto; padding: 4rem 1.5rem; }
+.title { text-align: center; color: var(--gold); margin-bottom: 1.5rem; }
+.parchment { background: #f1e5c8; color: #2b1d14; padding: 2rem; border-radius: 12px; }
+.parchment .btn { margin-top: 1rem; }
+.center { text-align: center; }
+
+/* ===== QUIZ ===== */
+.progress { font-size: 0.9rem; opacity: 0.7; margin-bottom: 0.5rem; }
+.question { font-family: "Cinzel", serif; font-size: 1.3rem; margin-bottom: 1rem; }
+.answer {
+  display: block; width: 100%; margin: 0.5rem 0; padding: 0.7rem 1rem;
+  cursor: pointer; text-align: left; font-size: 1rem; font-family: inherit;
+  background: transparent; color: #2b1d14;
+  border: 2px solid #7a5a1f; border-radius: 10px;
+}
+.answer:hover { background: #e4d3a8; }
+.result-house { font-family: "Cinzel", serif; font-size: 2.2rem; color: var(--main); margin: 0.5rem 0; }
+
+/* ===== CARDS ===== */
+.grid { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.card { border: 1px solid var(--gold); border-radius: 12px; padding: 1rem; }
+.card:hover { box-shadow: 0 0 20px var(--gold); }
+.card h3 { color: var(--gold); margin-bottom: 0.4rem; }
+.card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; margin-bottom: 0.6rem; }
+
+.footer { position: relative; z-index: 1; text-align: center; padding: 2rem; border-top: 1px solid var(--gold); }
+
+/* ===== PHONE ===== */
+@media (max-width: 800px) {
+  .hero { grid-template-columns: 1fr; text-align: center; }
+  .frame { order: -1; }
+}

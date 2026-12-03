@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-house="gryffindor" data-mode="nox">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Wizarding Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=IM+Fell+English&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="candles"></div>
+  <canvas id="sparkles"></canvas>
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <strong>YOUR NAME</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div>
+      <select id="house">
+        <option value="gryffindor">Red + Gold</option>
+        <option value="slytherin">Green + Silver</option>
+        <option value="ravenclaw">Blue + Bronze</option>
+        <option value="hufflepuff">Yellow + Black</option>
+      </select>
+      <button id="mode" class="btn small">Lumos</button>
+    </div>
+  </header>
+
+  <!-- HERO: paste your photo link in src -->
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Welcome to</p>
+      <h1>YOUR NAME</h1>
+      <h2>Frontend Developer</h2>
+      <p>Turning ideas into magic, one line of code at a time.</p>
+      <a href="#projects" class="btn">Enter the Castle</a>
+    </div>
+    <div class="frame">
+      <img src="PASTE-YOUR-PHOTO-LINK-HERE" alt="My photo" />
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2 class="title">The Sorting Hat</h2>
+    <div class="parchment">
+      <p>Write about yourself here.</p>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="section">
+    <h2 class="title">The Sorting Quiz</h2>
+    <div class="parchment center" id="quiz-box"></div>
+  </section>
+
+  <!-- SKILLS: copy a card to add more -->
+  <section id="skills" class="section">
+    <h2 class="title">Potions &amp; Spells</h2>
+    <div class="grid">
+      <div class="card"><h3>HTML</h3></div>
+      <div class="card"><h3>CSS</h3></div>
+      <div class="card"><h3>JavaScript</h3></div>
+      <div class="card"><h3>TypeScript</h3></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS: copy a card to add more, paste image link in src -->
+  <section id="projects" class="section">
+    <h2 class="title">The Room of Requirement</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="PASTE-PROJECT-IMAGE-LINK-HERE" alt="Project 1" />
+        <h3>Project One</h3>
+        <p>Short description of the project.</p>
+        <a href="https://github.com/yourname/project1">Code</a>
+      </div>
+      <div class="card">
+        <img src="PASTE-PROJECT-IMAGE-LINK-HERE" alt="Project 2" />
+        <h3>Project Two</h3>
+        <p>Short description of the project.</p>
+        <a href="https://github.com/yourname/project2">Code</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2 class="title">Owl Post</h2>
+    <div class="parchment center">
+      <p>Send me an owl.</p>
+      <a class="btn" href="mailto:you@example.com">Email me</a>
+      <a class="btn small" href="https://github.com/yourname">GitHub</a>
+      <a class="btn small" href="https://linkedin.com/in/yourname">LinkedIn</a>
+    </div>
+  </section>
+
+  <footer class="footer">Mischief managed. 🪄</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
