@@ -3,7 +3,7 @@ const ME = {
   role: "Frontend Developer",
 
   // 📸 PASTE MY PHOTO LINK BETWEEN THE QUOTES (leave "" to show a placeholder)
-  photo: "https://i.postimg.cc/Pf4mbnFf/3cffa40d-0fcf-4916-9e41-7f0ee160333c.jpg",
+  photo: "me.png",
 
   // Words that get typed under MY name
   typed: ["a Frontend Developer", "The Math Goddess", "Happy Birthday Karlina!", "always learning MTK"],
