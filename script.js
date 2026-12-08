@@ -1,22 +1,22 @@
 const ME = {
-  name: "YOUR NAME",
+  name: "Karlina (Ainyna)",
   role: "Frontend Developer",
 
   // 📸 PASTE MY PHOTO LINK BETWEEN THE QUOTES (leave "" to show a placeholder)
-  photo: "",
+  photo: "https://i.postimg.cc/Pf4mbnFf/3cffa40d-0fcf-4916-9e41-7f0ee160333c.jpg",
 
   // Words that get typed under MY name
-  typed: ["a Frontend Developer", "a Spell Caster of CSS", "a Bug Squasher", "always learning magic"],
+  typed: ["a Frontend Developer", "The Math Goddess", "Happy Birthday Karlina!", "always learning MTK"],
 
   about: [
-    "Hello, I'm a young wizard of the web! I love turning ideas into websites that feel alive.",
-    "This is my very first project, built to learn HTML, CSS and JavaScript. Every line of code is a new spell I've learned.",
+    "Halo aku Ainyna atau karlina! aku adalah seorang Frontend Developer!.",
+    "This is my very first project, built to learn HTML, CSS and JavaScript. Every line of code is a new Lesson i got from Assalaam I've learned.",
   ],
   facts: [
-    { icon: "📍", label: "Location", text: "Somewhere in the wizarding world" },
-    { icon: "🎓", label: "Learning", text: "HTML, CSS, JavaScript, TypeScript" },
-    { icon: "☕", label: "Fuel", text: "Tea and curiosity" },
-    { icon: "🎯", label: "Goal", text: "Become a master web wizard" },
+    { icon: "📍", label: "Location", text: "Somewhere in the Green colored school" },
+    { icon: "🎓", label: "Learning", text: "HTML, CSS, JavaScript, TypeScript, and also MTK" },
+    { icon: "☕", label: "Fuel", text: "Aku suka yang manis manis!" },
+    { icon: "🎯", label: "Goal", text: "Jadi Psikologis sih, tapi ya, aku punya skill ini!" },
   ],
 
   stats: [
@@ -39,17 +39,17 @@ const ME = {
   // For a real picture add:  image: "https://your-link.jpg"
   projects: [
     { title: "Marauder's Map Tracker", type: "Web", emoji: "🗺️", colors: ["#7a1f2b", "#d4a94f"],
-      text: "A map app that shows where everyone is. Mischief not included.", tags: ["HTML", "CSS", "JS"], code: "https://github.com/yourname", live: "" },
+      text: "A map app that shows where everyone is. Mischief not included.", tags: ["HTML", "CSS", "JS"], code: "https://github.com/Ryan11228", live: "" },
     { title: "Potion Master", type: "Game", emoji: "🧪", colors: ["#1f6b47", "#a6e3a1"],
-      text: "A browser game where you mix ingredients to brew the perfect potion.", tags: ["JavaScript", "Canvas"], code: "https://github.com/yourname", live: "" },
+      text: "A browser game where you mix ingredients to brew the perfect potion.", tags: ["JavaScript", "Canvas"], code: "https://github.com/Ryan11228", live: "" },
     { title: "Spellbook Notes", type: "Tool", emoji: "📖", colors: ["#25489a", "#9ec5ff"],
-      text: "A cozy notes app that saves everything in your browser.", tags: ["TypeScript", "localStorage"], code: "https://github.com/yourname", live: "" },
+      text: "A cozy notes app that saves everything in your browser.", tags: ["TypeScript", "localStorage"], code: "https://github.com/Ryan11228", live: "" },
     { title: "Owl Mail Messenger", type: "Web", emoji: "🦉", colors: ["#5a3b1a", "#e0b878"],
-      text: "A chat interface where every message is delivered by owl.", tags: ["HTML", "CSS", "JS"], code: "https://github.com/yourname", live: "" },
+      text: "A chat interface where every message is delivered by owl.", tags: ["HTML", "CSS", "JS"], code: "https://github.com/Ryan11228", live: "" },
     { title: "Quidditch Scoreboard", type: "Tool", emoji: "🏆", colors: ["#9a6a00", "#ffe27a"],
-      text: "A live scoreboard to track goals, catches and the golden snitch.", tags: ["JavaScript", "CSS"], code: "https://github.com/yourname", live: "" },
+      text: "A live scoreboard to track goals, catches and the golden snitch.", tags: ["JavaScript", "CSS"], code: "https://github.com/Ryan11228", live: "" },
     { title: "Wizard Chess", type: "Game", emoji: "♟️", colors: ["#2a2a3d", "#a8a8d8"],
-      text: "Play chess against the computer. The pieces are very dramatic.", tags: ["TypeScript", "Game Logic"], code: "https://github.com/yourname", live: "" },
+      text: "Play chess against the computer. The pieces are very dramatic.", tags: ["TypeScript", "Game Logic"], code: "https://github.com/Ryan11228", live: "" },
   ],
 
   timeline: [
@@ -66,9 +66,9 @@ const ME = {
     { icon: "🧠", title: "TypeScript Learner", text: "Taming types, one error at a time." },
   ],
 
-  email: "you@example.com",
-  github: "https://github.com/yourname",
-  linkedin: "https://linkedin.com/in/yourname",
+  email: "arianmnauval3@gmail.com",
+  github: "https://github.com/Ryan11228",
+  Youtube: "https://www.youtube.com/watch?v=9puTu3Xtpzc",
 };
 
 /* =====================================================================
