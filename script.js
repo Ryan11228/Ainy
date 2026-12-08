@@ -1,14 +1,11 @@
-/* =====================================================================
-   ✏️  EDIT YOUR INFO HERE  (this is the only part you need to change)
-   ===================================================================== */
 const ME = {
   name: "YOUR NAME",
   role: "Frontend Developer",
 
-  // 📸 PASTE YOUR PHOTO LINK BETWEEN THE QUOTES (leave "" to show a placeholder)
+  // 📸 PASTE MY PHOTO LINK BETWEEN THE QUOTES (leave "" to show a placeholder)
   photo: "",
 
-  // Words that get typed under your name
+  // Words that get typed under MY name
   typed: ["a Frontend Developer", "a Spell Caster of CSS", "a Bug Squasher", "always learning magic"],
 
   about: [
